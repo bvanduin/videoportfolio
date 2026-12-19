@@ -7,7 +7,7 @@
 
 /* Spacing scale: every margin, gap and padding below uses one of these */
 :root{color-scheme:dark;
---bg:#241E19;--banner:#181411;--panel:#332B24;--frame:#3E342B;--text:#EFE6D8;--mute:#B3A596;--edge:#5A4E43;--rule:#3D332B;
+--bg:#3A3027;--banner:#181411;--panel:#4A3F34;--frame:#54483C;--text:#EFE6D8;--mute:#B3A596;--edge:#5A4E43;--rule:#3D332B;
 --accent:#7709AA;--accent-text:#D2AEEF;--line:2px solid var(--edge);
 --serif:Armag,Georgia,"Times New Roman",serif;--sans:Metropolis,system-ui,"Segoe UI",Arial,sans-serif;
 --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2.5rem;--s5:3.5rem;--pad:1.25rem;--gut:clamp(1.25rem,3vw,3.5rem)}
