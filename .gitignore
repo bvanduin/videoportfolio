@@ -1,0 +1,9 @@
+# Originals and project files stay on your computer, never in the repo
+_source/*
+!_source/.gitkeep
+*.mov
+*.mkv
+*.prproj
+*.aep
+*.psd
+.DS_Store
